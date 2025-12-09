@@ -1,0 +1,20 @@
+# Python 
+# Ignorar arquivos de compilação
+*.pyc
+__pycache__/
+
+# Ambiente Virtual
+# O nome padrão do seu ambiente virtual é .venv
+.venv/
+venv/
+env/
+
+# Logs e Persistência
+# Ignorar a pasta onde o sistema gera logs (Requisito de Persistência)
+logs/
+*.log
+
+# Outros arquivos temporários
+*.bak
+*~
+.DS_Store
